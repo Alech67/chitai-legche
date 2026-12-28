@@ -1,0 +1,36 @@
+[
+    {"id":"onegin", "title":"Евгений Онегин", "author":"А.С.Пушкин", "file":"omegin.txt","lang":"ru-RU"},
+
+    {
+        "id":"gore", "title":"Горе от ума", "author":"А.С.Грибоедов", "file":"gore.txt","lang":"ru-RU"
+    },
+
+     {
+        "id":"otsi", "title":"Отцы и дети", "author":"И.С.Тургенев", "file":"otsi.txt","lang":"ru-RU"
+    },
+
+    {
+        "id":"dushi", "title":"Мёртвые души", "author":"Н.С.Гоголь", "file":"dushi.txt","lang":"ru-RU"
+    },
+
+    {
+        "id":"skazka", "title":"Сказка о рыбаке и рыбке", "author":"А.С.Пушкин", "file":"skazka.txt","lang":"ru-RU"
+    },
+
+    {
+        "id":"alisa","title":"Alice's adventures in Wonderland", "author":"Lewis Caroll","file":"alisa.txt","lang":"en-US"
+    },
+    {
+        "id":"women","title":"Little Women", "author":"Loisa May Alcott","file":"women.txt","lang":"en-US"
+    },
+
+    {
+        "id":"sherlock","title":"The Adventures of Sherlock Holmes", "author":"Arthur Conan Doyle","file":"sherlock.txt","lang":"en-US"
+    },
+    {
+        "id":"island","title":"Treasure Island", "author":"Robert Louis Stevenson","file":"island.txt","lang":"en-US"
+    },
+    {
+        "id":"gatsby","title":"The Great Gatsby", "author":"Fransis Scott Fitzgerald","file":"gatsby.txt","lang":"en-US"
+    }
+]

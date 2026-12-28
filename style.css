@@ -1,0 +1,144 @@
+:root {
+    --dark: #191918;
+    --gray: #696871;
+    --purple: #5454D4
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.jojo {
+    padding-block: 30px;
+}
+
+.jojo__container {
+    max-width: 1069px;
+    margin-inline: auto;
+}
+
+.jojo__nav {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.jojo__list {
+    display: flex;
+    margin: auto;
+    gap: 480px;
+}
+
+ul {
+    list-style: none;
+}
+
+body {
+    font-family: 'OpenDyslexic';
+}
+
+a {
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: OpenDyslexic;
+    src: url(fonts/opendyslex/OpenDyslexic-Regular.otf) format('opentype'),
+    url(fonts/opendyslex/OpenDyslexic-Regular.woff)
+}
+
+.jojo__list-link {
+    font-weight: 700;
+    font-size: 30px;
+    color: var(--gray);
+    transition: color 0.3s;
+}
+
+.jojo__list-link.active {
+    color: var(--dark);
+    border-bottom: 4px solid var(--purple);
+}
+
+.jojo__list-link:hover {
+    color: var(--dark);
+}
+
+.hero-header__container {
+    max-width: 1069px;
+    margin-inline: auto;
+}
+
+.hero-header__nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-header__list {
+    display: flex;
+    margin: auto;
+    gap: 120px
+}
+
+.hero-header__link {
+    color:white;
+    padding: 10px 59px;
+    font-size: 18px;
+    background-color: var(--purple);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.hero-header__link:hover {
+    opacity: 90%;
+}
+
+.hero__list-nazv {
+    padding-inline: 30px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    font-size: 20px;
+}
+
+.hero__list-nazv {
+    display: flex;
+    margin: auto;
+    gap: 1px
+}
+
+.hero__list-obl {
+    padding-top: 70px;
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 30px;
+}
+
+.nazv-rus {
+    color: var(--dark);
+    transition: 0.3s;
+}
+
+.nazv-rus:hover {
+    color:darkblue;
+}
+
+#bookContent {
+    margin-left: 30px;
+}
+
+.clickable-word {
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.clickable-word:hover {
+    background-color:gold;
+    border-radius: 4px;
+}
+
+.text {
+    margin-left: 30px;
+    margin-right: 200px;
+    font-size: 20px;
+}
